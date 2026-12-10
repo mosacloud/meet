@@ -1,4 +1,6 @@
 {
+  "name": "Mosa Meet",
+  "short_name": "Meet",
   "icons": [
     {
       "src": "/android-chrome-192x192.png",
