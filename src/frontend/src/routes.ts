@@ -19,6 +19,7 @@ const TermsOfServiceRoute = lazy(
 const AccessibilityRoute = lazy(
   () => import('@/features/legalsTerms/Accessibility')
 )
+const NewRoomRoute = lazy(() => import('@/features/rooms/routes/NewRoom'))
 const RoomRoute = lazy(() => import('@/features/rooms/routes/Room'))
 const FeedbackRoute = lazy(() => import('@/features/rooms/routes/Feedback'))
 const ConnectionTestRoute = lazy(
@@ -29,6 +30,7 @@ const roomIdRegex = new RegExp(`^[/](?<roomId>${flexibleRoomIdPattern})$`)
 
 export const routes: Record<
   | 'home'
+  | 'newRoom'
   | 'room'
   | 'feedback'
   | 'connectionTest'
@@ -51,6 +53,11 @@ export const routes: Record<
     name: 'home',
     path: '/',
     Component: HomeRoute,
+  },
+  newRoom: {
+    name: 'newRoom',
+    path: '/new',
+    Component: NewRoomRoute,
   },
   room: {
     name: 'room',
